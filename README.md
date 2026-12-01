@@ -1,21 +1,3 @@
-\<h1 align="center">Hi, I'm Saksham Regmi 👋\</h1>
-
-\<p align="center">
-&#x20; \<b>BSc CSIT Student · Aspiring Backend Developer · Full-Stack Learner\</b>
-\</p>
-
-\<p align="center">
-&#x20; \<i>Learning, building, breaking things, and improving one project at a time.\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/YOUR-GITHUB-USERNAME](https://github.com/YOUR-GITHUB-USERNAME)">
-&#x20;   \<img src="[https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile Views" />
-&#x20; \</a>
-\</p>
-
----
-
 ## 👨‍💻 About Me
 
 - 🎓 **3rd Semester BSc CSIT student**
