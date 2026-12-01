@@ -45,7 +45,7 @@ I'm a BSc CSIT student from Nepal who enjoys software development, problem-solvi
 | To-Do & Notes App | A task and notes website that keeps your data after closing and tracks deadlines with timers | HTML, CSS, JavaScript |
 | *More coming soon* | I'm building more projects as I learn | |
 
-> Add links to your repositories here as you publish them.
+..............................................
 
 ---
 
