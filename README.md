@@ -1,6 +1,6 @@
 # Hi, I'm Saksham Regmi 👋
 
-> **"My Prime is still Undefeated From Me."**
+> **"My Prime is still Undefeated By Me."**
 
 I'm a BSc CSIT student from Nepal who enjoys software development, problem-solving, and building reliable applications. I'm working towards becoming a **Backend Developer**, and I care about writing clean, tested code that actually works.
 
